@@ -1,5 +1,5 @@
 # Title: Bryan's Curated Pi-hole Blocklist — Smart TV / IoT telemetry
-# Build date: 2026-12-09 04:03 EST
+# Build date: 2026-12-10 04:03 EST
 # Domains: 2,077
 # Sources:
 #   https://raw.githubusercontent.com/Perflyst/PiHoleBlocklist/master/SmartTV.txt
