@@ -1,6 +1,6 @@
 # Title: Bryan's Curated Pi-hole Blocklist — Smart TV / IoT telemetry
-# Build date: 2026-12-19 04:09 EST
-# Domains: 2,012
+# Build date: 2026-12-20 04:05 EST
+# Domains: 2,013
 # Sources:
 #   https://raw.githubusercontent.com/Perflyst/PiHoleBlocklist/master/SmartTV.txt
 #   https://raw.githubusercontent.com/Perflyst/PiHoleBlocklist/master/AmazonFireTV.txt
@@ -1284,6 +1284,7 @@ noticefile.samsungcloudsolution.com
 notify.firetv.bugsnag.appstore.a2z.com
 np-rdx2-lgtvsdp-com.aws-prd.net
 np.nextlgsdp.com
+nr.mi.com
 nr.nextlgsdp.com
 nu.nextlgsdp.com
 nz-ad-lgsmartad-com.aws-prd.net
