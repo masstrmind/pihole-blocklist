@@ -1,6 +1,6 @@
 # Title: Bryan's Curated Pi-hole Blocklist — Trackers / telemetry
-# Build date: 2026-12-21 04:09 EST
-# Domains: 43,663
+# Build date: 2026-12-22 04:07 EST
+# Domains: 43,676
 # Sources:
 #   https://v.firebog.net/hosts/Easyprivacy.txt
 # Format: one domain per line (Pi-hole compatible)
@@ -4950,6 +4950,7 @@ alamocapital.actonservice.com
 alapita.openapp.link
 alb.reddit.com
 albanychicago.advancedtech.com
+alchemyjewels.com
 ald.aldautomotive.be
 alereinc.actonservice.com
 aleroninc.actonservice.com
@@ -5176,6 +5177,7 @@ analytics-stamp.confi.com.vc
 analytics-static.ugc.bazaarvoice.com
 analytics-tracker.thescore.com
 analytics-tracking.meetup.com
+analytics-v2.eip.telegraph.co.uk
 analytics-wcms.joins.net
 analytics-zone-1.api.leadfamly.com
 analytics.163.com
@@ -5879,6 +5881,7 @@ apcinfo.vertexstandard.com
 ape-tagit.timeinc.net
 apeagle.io
 apenterprise.io
+apeorganics.com
 aperio.leicabiosystems.com
 apfbrk.butorline.hu
 apharponloun.com
@@ -7612,6 +7615,7 @@ berserkhydrant.com
 bersondeanstevens.actonservice.com
 bestboundary.com
 bestbuy.actonservice.com
+bestcaradvice.com
 bestclimbers.net
 bestcoffeemachine.net
 bestill.help.no
@@ -7685,6 +7689,7 @@ bigdata.clarin.com
 bigfishapparel.com
 biggerbling.com
 bighornbasin.net
+bigpawdesigns.com
 bigpicframing.com
 bigwetbrush.com
 bigworldfashion.com
@@ -8153,6 +8158,7 @@ brotherslocket.com
 brownboxgroup.com
 browndogmanor.com
 brownmouse.net
+browsecasts.com
 browser-updater.yandex.net
 browser.covatic.io
 browser.pipe.aria.microsoft.com
@@ -9934,6 +9940,7 @@ cruntn.receno.com
 crvayw.kagunosato.com
 crwdcntrl.net
 cryo.socialblade.com
+cryptcal.com
 crypticgenius.com
 crypto.egghead.link
 crystalboulevard.com
@@ -10048,6 +10055,7 @@ culture.pandasuite.io
 culturedcamera.com
 culturedfeather.com
 cumbersomecarpenter.com
+cuppadoodle.com
 cups.republicoftea.com
 curated.fieldtest.cc
 curatedtea.com
@@ -10412,6 +10420,7 @@ dap.hindustantimes.com
 dapperdiscussion.com
 darkartsyoga.com
 darklinear.net
+darkmeteor.com
 darngavel.com
 dart.onjoyri.de
 dash.getsitecontrol.com
@@ -11163,6 +11172,7 @@ delete.atea.fi
 deleteme.intuit.com
 delicatecascade.com
 deliciousducks.com
+deliciousrev.com
 delikoko.openapp.link
 delivery.email-pepipost.branch.rocks
 delivery.lululemon.com
@@ -11200,6 +11210,7 @@ dessertwhiskey.com
 desuscripcion.phg.palladiumhotelgroup.com
 detailedgovernment.com
 detailedkitten.com
+detailmgr.com
 details.pella.com
 detectdinner.com
 detectdiscovery.com
@@ -11840,6 +11851,7 @@ dqsfil.pikolinos.com
 dr6vcclmzwk74.cloudfront.net
 dragcal.com
 dragonbats.com
+dragonlace.net
 dragontamer.net
 drainpaste.com
 dramajib.com
@@ -35127,6 +35139,7 @@ stats.multiplelenses.com
 stats.multiply.cloud
 stats.musicuniverse.education
 stats.myherocard.com
+stats.myibtimes.com
 stats.napaconnect.ca
 stats.navedislam.com
 stats.nddmed.com
