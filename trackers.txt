@@ -1,6 +1,6 @@
 # Title: Bryan's Curated Pi-hole Blocklist — Trackers / telemetry
-# Build date: 2026-12-23 04:04 EST
-# Domains: 43,676
+# Build date: 2026-12-24 04:05 EST
+# Domains: 43,695
 # Sources:
 #   https://v.firebog.net/hosts/Easyprivacy.txt
 # Format: one domain per line (Pi-hole compatible)
@@ -5678,6 +5678,7 @@ analytics.tsoftapps.com
 analytics.tufos.com.br
 analytics.turnertv.com
 analytics.tver.jp
+analytics.twitter.com
 analytics.ubs.com
 analytics.uhhospitals.org
 analytics.underarmour.com
@@ -7107,7 +7108,9 @@ australiarevival.com
 auth.carte-gr.total.fr
 authentic3d.actonservice.com
 authsmtp.happ.social
+autoanew.com
 autoappearancetraining.com
+autoeffort.com
 autoimmunity.thermo.com
 autoimmunity.thermofisher.com
 automate.gixxy.com
@@ -7119,6 +7122,7 @@ automationtest.pemco.com
 automotive-business.vodafone.com
 automotive.autodeskcommunications.com
 automotive.balluff.com
+autoowns.com
 autovista-fi.autovistagroup.com
 autovista-fr.autovistagroup.com
 autovista-se.autovistagroup.com
@@ -7453,6 +7457,7 @@ banks.adpinfo.com
 banner.appsflyersdk.com
 bannerave.com
 banstat.nadavi.net
+banyanweb.com
 bapages.carte-gr.total.fr
 barbarousbase.com
 barbershirts.com
@@ -7796,6 +7801,7 @@ blog.tagcentral.fr
 blog.trinityconsultants.com
 bloomreach.co
 bloomsend.com
+bloomsfair.com
 blsoof.wirwinzer.de
 blue-rocket.actonservice.com
 blue.nbc4i.com
@@ -7870,6 +7876,7 @@ bobcad.actonservice.com
 bobswatches.actonservice.com
 boelsl.lastijerasmagicas.com
 boewzj.meiji-jisho.com
+bogusreality.com
 boiledegglabs.com
 boilingbeetle.com
 boilingcredit.com
@@ -7891,6 +7898,7 @@ boomboomcloud.com
 boomerang.dell.com
 boostbehavior.com
 booster.osnova.io
+boosterfunnel.com
 bopmkf.lolahome.es
 boqufs.2nn.jp
 boredcrown.com
@@ -8589,6 +8597,7 @@ cattell.loanzify.app
 cattlecommittee.com
 cauldronfest.com
 causecherry.com
+causeguru.com
 cautiouscherries.com
 cautiouscrate.com
 cautiouscredit.com
@@ -9159,6 +9168,7 @@ coffeycomm.actonservice.com
 cogstate.actonservice.com
 cogxmr.travelplanet.pl
 cohesive.actonservice.com
+cohesivemind.com
 col.casa.it
 col.idealista.com
 col.idealista.it
@@ -9371,6 +9381,7 @@ community.axiscapital.com
 community.chpw.org
 community.fusesource.com
 community.keeperz.app
+commzen.com
 compare.easyviaggio.com
 compare.easyviajar.com
 comparereaction.com
@@ -11596,6 +11607,7 @@ discover2.secureforms.mcafee.com
 discoverorg.actonservice.com
 discreetfield.com
 discreetquarter.com
+discusfishinfo.com
 dispatchunique.com
 dispeldesign.com
 displaymaxmerchandising.actonservice.com
@@ -11762,6 +11774,7 @@ docyjy.ryderwear.com
 dodgebugs.com
 doeeyeddear.com
 dogcollarfavourbluff.com
+doghunter.net
 doh.cq0.co
 dohmen.actonservice.com
 dollarbouquet.com
@@ -12331,6 +12344,7 @@ education.moodybible.org
 education.ricoh.ch
 education.ricoh.fr
 education.velocify.com
+educationbyte.com
 educationcar.com
 educationlink.clear360.com
 educontinua.javeriana.edu.co
@@ -13530,6 +13544,7 @@ exhibit.ubm-events.com
 exhibition.edm.globalsources.com
 exhibitsneeze.com
 eximius.epoise.com
+existholistic.com
 exitachieve.myre.io
 exitblocked.com
 exmeqy.smartbuyglasses.de
@@ -13837,6 +13852,7 @@ finalizeforce.com
 finalleague.com
 finaloptics.com
 financefear.com
+financepunch.com
 financialeducation-info.uchicago.edu
 financialservices.nada.org
 financialservices.teranet.ca
@@ -13880,6 +13896,7 @@ fitgreatest.com
 fitnessmapper.com
 fitnesssponsor.com
 fitwithalpine.com
+fivebits.net
 fiveplusthree.com
 fivesidedsquare.com
 fiwinet.firmenwissen.com
@@ -13903,6 +13920,7 @@ fkupm8697t19.eyevolution.de
 fkwc.sfr.fr
 fkxlsc.fenix-store.com
 fl5dpe.oui.sncf
+flagsflyforever.com
 flakyfeast.com
 flameuncle.com
 flashplayerfeedback.adobe.com
@@ -23800,6 +23818,7 @@ metrics.travelodge.com
 metrics.trendmicro.co.jp
 metrics.trendmicro.com
 metrics.trendyol.com
+metrics.tresorit.com
 metrics.trovix.com
 metrics.trucker.com
 metrics.tryg.dk
