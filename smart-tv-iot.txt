@@ -1,6 +1,6 @@
 # Title: Bryan's Curated Pi-hole Blocklist — Smart TV / IoT telemetry
-# Build date: 2026-12-25 04:05 EST
-# Domains: 2,013
+# Build date: 2026-12-26 04:06 EST
+# Domains: 2,011
 # Sources:
 #   https://raw.githubusercontent.com/Perflyst/PiHoleBlocklist/master/SmartTV.txt
 #   https://raw.githubusercontent.com/Perflyst/PiHoleBlocklist/master/AmazonFireTV.txt
@@ -357,7 +357,6 @@ assoc-msdk-cn.amazon-adsystem.com
 assoc-msdk-eu.amazon-adsystem.com
 assoc-msdk-us.amazon-adsystem.com
 at-ad-lgsmartad-com.aws-prd.net
-at-beta.amazon-adsystem.com
 at-gamma-us-east.amazon-adsystem.com
 at-info-lgsmartad-com.aws-prd.net
 at-rdx2-lgtvsdp-com.aws-prd.net
@@ -1310,7 +1309,6 @@ ota.cdn.pandora.xiaomi.com
 ota.ptqy.gitv.tv
 ottl7-l2.pandora.xiaomi.com
 p-hbbtv.superrtl.de
-p.sec.miui.com
 p.www.xiaomi.com
 pa-ad-lgsmartad-com.aws-prd.net
 pa-info-lgsmartad-com.aws-prd.net
