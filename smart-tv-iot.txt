@@ -1,6 +1,6 @@
 # Title: Bryan's Curated Pi-hole Blocklist — Smart TV / IoT telemetry
-# Build date: 2026-12-28 04:08 EST
-# Domains: 2,011
+# Build date: 2026-12-29 04:04 EST
+# Domains: 2,020
 # Sources:
 #   https://raw.githubusercontent.com/Perflyst/PiHoleBlocklist/master/SmartTV.txt
 #   https://raw.githubusercontent.com/Perflyst/PiHoleBlocklist/master/AmazonFireTV.txt
@@ -257,6 +257,7 @@ am-ad-lgsmartad-com.aws-prd.net
 am-rdx2-lgtvsdp-com.aws-prd.net
 am.nextlgsdp.com
 amauthprd.samsungcloudsolution.com
+ams-howl.api.intl.miui.com
 analytics-api.samsunghealthcn.com
 analytics-dev-api.test.samsunghealth.com
 analytics-stg.samsungknox.com
@@ -278,6 +279,7 @@ api-hub.samsungyosemite.com
 api-launcher-em.hismarttv.com
 api-launcher-na.hismarttv.com
 api-mf1.meta.ndmdhs.com
+api-partners.kindred.co
 api-rec.stellar.intl.miui.com
 api.accelerator.intl.miui.com
 api.ads.xiaomi.com
@@ -309,6 +311,7 @@ api.micloud.xiaomi.net
 api.mintbrs.intl.miui.com
 api.miui.security.xiaomi.com
 api.muc.intl.miui.com
+api.newsfeed.intl.miui.com
 api.runestone.samsung.com
 api.sec.miui.com
 api.setting.intl.miui.com
@@ -720,6 +723,7 @@ events.app-performance.music.amazon.dev
 events.appsflyer.com
 events.cid.samba.tv
 events.miui.com
+events.viuing.io
 events3.adcolony.com
 events3alt.adcolony.com
 extranet.ap-south-1.miui-l7-feedback.gualne84bg.elb.xiaomi.com
@@ -947,6 +951,7 @@ in-protect-dev.sec.intl.miui.com
 in-rdx2-lgtvsdp-com.aws-prd.net
 in.nextlgsdp.com
 in.tv.global.mi.com
+ind-howl.api.intl.miui.com
 india.miui.com
 inf.miui.com
 info.analysis.kp.sec.miui.com
@@ -1009,6 +1014,8 @@ jp.rdx2.lgtvsdp.com
 jupiter.intl.sys.miui.com
 jupiter.rus.sys.miui.com
 jupiter.sys.miui.com
+kaikai-now.eu.cosmose.co
+kaikai-now.sg.cosmose.co
 ke-ad-lgsmartad-com.aws-prd.net
 ke-info-lgsmartad-com.aws-prd.net
 ke-rdx2-lgtvsdp-com.aws-prd.net
@@ -1071,6 +1078,7 @@ log-abroad.avlyun.sec.miui.com
 log-ingestion-eu.samsungacr.com
 log-ingestion.samsungacr.com
 log.internetat.tv
+log.lscreenc.com
 log.musical.ly
 logs.locarta.co
 logs.prod.ap.int.roku.com
@@ -1177,8 +1185,6 @@ mistat.xiaomi.com
 mistat.xiaomi.com.download.ks-cdn.com
 mistat.xiaomi.com.mgslb.com
 mitv.tracking.intl.miui.com
-miui-l7-data-other-c3.pt.miui.com
-miui-l7-data-other.pt.miui.com
 miui.net
 mk-ad-lgsmartad-com.aws-prd.net
 mk-info-lgsmartad-com.aws-prd.net
@@ -1205,6 +1211,7 @@ mobileanalytics.us-east-1.amazonaws.com
 mobileapptracking.com
 mon.be.xiaomi.com
 monitor.pt.ai.xiaomi.com
+mos-howl.api.intl.miui.com
 mp.nextlgsdp.com
 mq.nextlgsdp.com
 mqs-log.miui.com
@@ -1612,6 +1619,7 @@ sg-info-lgsmartad-com.aws-prd.net
 sg-rdx2-lgtvsdp-com.aws-prd.net
 sg.nextlgsdp.com
 sgp-api.xmpush.global.xiaomi.com
+sgp-howl.api.intl.miui.com
 sh.nextlgsdp.com
 shealth-analytics-api.samsunghealth.com
 shealth-analytics-stg-api.samsunghealth.com
@@ -1704,6 +1712,7 @@ stats.hbbtv.smartclip.net
 stats.samsungpass.com
 statusapi.micloud.xiaomi.net
 stg-apigw.samsungdmroute.com
+stream.feedcoopapi.com
 supersonicads-a.akamaihd.net
 sv-ad-lgsmartad-com.aws-prd.net
 sv-info-lgsmartad-com.aws-prd.net
