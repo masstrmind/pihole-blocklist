@@ -1,5 +1,5 @@
 # Title: Bryan's Curated Pi-hole Blocklist — Trackers / telemetry
-# Build date: 2026-12-29 04:04 EST
+# Build date: 2026-12-30 04:10 EST
 # Domains: 43,779
 # Sources:
 #   https://v.firebog.net/hosts/Easyprivacy.txt
